@@ -1,274 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="media-responsive.css">
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemoteHub | Ask real people first</title>
+<meta name="description" content="A user research page where loose cards get sorted into groups as you scroll, with six kinds of tests to choose.">
+<link rel="icon" href="img/sketch.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">RemoteHub</a>
+  <nav aria-label="Main"><a href="#make">Card sort</a><a href="#menu">Tests</a><a href="#about">Who answers</a><a href="#find">Start</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="blob" aria-hidden="true"></div>
+  <h1><span><i>Ask people</i></span> <span><i>first</i></span></h1>
+  <div class="prod"><img src="img/team.webp" alt="Four people around a desk looking at one design" width="1100" height="804"></div>
+  <div class="say"><p>Show your design to real people before you build it. Answers the same day.</p><a class="btn" href="#menu">Choose a test</a></div>
+</div></section>
 
-    <!-- top banner -->
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 470"><g class="col"><rect x="10" y="30" width="186" height="400" rx="22" fill="#fff"/><text x="103" y="92" class="hd">Fruit</text></g><g class="col"><rect x="207" y="30" width="186" height="400" rx="22" fill="#fff"/><text x="300" y="92" class="hd">Bakery</text></g><g class="col"><rect x="404" y="30" width="186" height="400" rx="22" fill="#fff"/><text x="497" y="92" class="hd">Cleaning</text></g><g class="cd" data-c="0"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Apples</text></g><g class="cd" data-c="2"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Soap</text></g><g class="cd" data-c="1"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Bread</text></g><g class="cd" data-c="0"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Pears</text></g><g class="cd" data-c="1"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Buns</text></g><g class="cd" data-c="2"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Sponge</text></g><g class="cd" data-c="0"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Plums</text></g><g class="cd" data-c="2"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Bleach</text></g><g class="cd" data-c="1"><rect x="-80" y="-29" width="160" height="58" rx="12"/><text y="8">Cake</text></g></svg></div>
+  <div><h2>Card sort</h2><ol id="steps">
+    <li><h3>A pile of cards</h3><p>Everything your shop sells, in no order at all.</p></li>
+    <li><h3>People start sorting</h3><p>They do it their way. That is the whole point.</p></li>
+    <li><h3>Groups appear</h3><p>Forty people, and most of them agree.</p></li>
+    <li><h3>Now name them</h3><p>And there is your menu. Nobody had to guess.</p></li>
+  </ol></div>
+</div></div></section>
 
-    <div class="top-banner">
-        <div class="container">
-            <div class="small-bold-text banner-text">🥳 New to Remote<span>Hub</span>: Open and Closed card sorting
-            </div>
-        </div>
-    </div>
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Tests</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-    <!-- nav bar -->
-    <nav>
-        <div class="container main-nav flex">
-            <div class="logo">
-                <a href="#" class="company-logo">
-                    <img src="./assets/asset 1.png" alt="company logo">
-                </a>
-                <p>Remote<span>Hub</span></p>
-            </div>
-            <div class="nav-links" id="nav-links">
-                <ul class="flex">
-                    <li><a href="#" class="hover-link">Products</a></li>
-                    <li><a href="#" class="hover-link">Customer</a></li>
-                    <li><a href="#" class="hover-link">Pricing</a></li>
-                    <li><a href="#" class="hover-link">Resources</a></li>
-                    <li><a href="#" class="hover-link secondary-button">Sign in</a></li>
-                    <li><a href="#" class="hover-link primary-button">Sign up</a></li>
-                </ul>
-            </div>
-            <a href="#" class="nav-toggle hover-link" id="nav-toggle">
-                <i class="fa-solid fa-bars"></i>
-            </a>
-        </div>
-    </nav>
-
-    <!-- header section -->
-    <header>
-        <div class="container header-section flex">
-            <div class="header-left">
-                <h1>Design Confidently</h1>
-                <p>RemoteHub is a remote user research platform that takes the guesswork out of design decisions by
-                    validating them with real users.</p>
-                <a href="#" class="primary-button get-started-btn">Get Started</a>
-            </div>
-            <div class="header-right">
-                <img src="./assets/asset 2.png" alt="hero image">
-            </div>
-        </div>
-    </header>
-
-    <!-- companies section -->
-
-    <section class="companies-section">
-        <div class="container">
-            <div class="small-bold-text companies-header">The world’s best companies rely on RemoteHub to make better
-                design decisions.</div>
-            <div class="logos flex">
-                <img class="logo" src="./assets/asset 3.png" alt="">
-                <img class="logo" src="./assets/asset 4.png" alt="">
-                <img class="logo" src="./assets/asset 5.png" alt="">
-                <img class="logo" src="./assets/asset 6.png" alt="">
-                <img class="logo" src="./assets/asset 7.png" alt="">
-                <img class="logo" src="./assets/asset 8.svg" alt="">
-                <img class="logo" src="./assets/asset 9.png" alt="">
-            </div>
-        </div>
-    </section>
-
-    <!-- features section -->
-
-    <section class="features-section">
-        <div class="container">
-            <div class="features-header">
-                <h2 class="features-heading-text">Your user research Swiss Army knife</h2>
-                <a href="#" class="secondary-button">See all features <i class="fa-solid fa-right-long"></i></a>
-            </div>
-            <div class="features-area flex">
-                <div class="features-card flex">
-                    <img src="./assets/asset 11.svg" alt="">
-                    <h3>Card Sorting</h3>
-                    <p>Discover how people group and label information.</p>
-                    <a href="#" class="secondary-button">Learn More <i class="fa-solid fa-right-long"></i></a>
-                </div>
-                <div class="features-card flex">
-                    <img src="./assets/asset 13.svg" alt="">
-                    <h3>Prototype tests</h3>
-                    <p>Discover how people navigate your Figma prototypes.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-right-long"></i></a>
-                </div>
-                <div class="features-card flex">
-                    <img src="./assets/asset 14.svg" alt="">
-                    <h3>First click tests</h3>
-                    <p>Test interaction with first click and navigation tests.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-right-long"></i></a>
-                </div>
-                <div class="features-card flex">
-                    <img src="./assets/asset 15.svg" alt="">
-                    <h3>Design surveys</h3>
-                    <p>Get feedback on images, videos or audio files.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-right-long"></i></a>
-                </div>
-                <div class="features-card flex">
-                    <img src="./assets/asset 16.svg" alt="">
-                    <h3>Preference tests</h3>
-                    <p>Find out which designs users prefer and why.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-right-long"></i></a>
-                </div>
-                <div class="features-card flex">
-                    <img src="./assets/asset 17.svg" alt="">
-                    <h3>Five second tests</h3>
-                    <p>Test comprehensibility by measuring first impressions.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-right-long"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- big features section -->
-
-    <section class="big-feature-section">
-        <div class="container flex big-feature-container">
-            <div class="feature-img">
-                <img src="./assets/asset 18.png" alt="">
-            </div>
-            <div class="feature-desc flex">
-                <h4>Effortless validation for</h4>
-                <h3>Design professionals</h3>
-                <p>Test interfaces, interaction flows, iconography and more, to help you create intuitive and delightful
-                    experiences for your users.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="big-feature-section">
-        <div class="container flex big-feature-container" id="second-big-feature">
-            <div class="feature-img">
-                <img src="./assets/asset 21.png" alt="">
-            </div>
-            <div class="feature-desc flex">
-                <h4>Effortless validation for</h4>
-                <h3>Design professionals</h3>
-                <p>Test interfaces, interaction flows, iconography and more, to help you create intuitive and delightful
-                    experiences for your users.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="big-feature-section">
-        <div class="container flex big-feature-container">
-            <div class="feature-img">
-                <img src="./assets/asset 24.png" alt="">
-            </div>
-            <div class="feature-desc flex">
-                <h4>Effortless validation for</h4>
-                <h3>Design professionals</h3>
-                <p>Test interfaces, interaction flows, iconography and more, to help you create intuitive and delightful
-                    experiences for your users.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- examples section -->
-
-    <section class="examples-section">
-        <div class="container">
-            <div class="examples-header flex">
-                <h2 class="examples-heading-text">One platform, endless possibilities</h2>
-                <a href="#" class="secondary-button">See more examples <i class="fa-solid fa-right-long"></i></a>
-            </div>
-            <div class="examples-area flex">
-                <a href="#" class="examples-card">
-                    <h3 class="card-text">Can user complete a task in my software interface?</h3>
-                </a>
-                <a class="examples-card" href="#"
-                    style="background: linear-gradient(rgb(0, 0, 0, 0.1), rgb(0, 0, 0, 0.8)), url(./assets/asset\ 34.jpeg); background-size: cover;">
-                    <h3 class="card-text">Can users find important pages on my website?</h3>
-                </a>
-                <a class="examples-card" href="#">
-                    <h3 class="card-text">Is my website’s intended audience clear? </h3>
-                </a>
-                <a class="examples-card" href="#">
-                    <h3 class="card-text">Do visitors understand what a page is about?</h3>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- cta section -->
-
-    <section class="cta-section">
-        <div class="container flex cta-section-container">
-            <h2>Start testing today</h2>
-            <p>Take the guesswork out of design decisions</p>
-            <a href="#" class="primary-button">Get Started</a>
-        </div>
-    </section>
-
-    <!-- footer -->
-
-    <footer>
-        <div class="container flex footer-container">
-            <div class="logo">
-                <a href="#" class="company-logo">
-                    <img src="./assets/asset 1.png" alt="company logo">
-                </a>
-                <p>Remote<span>Hub</span></p>
-            </div>
-            <div class="link-column flex">
-                <h4>Product</h4>
-                <a href="#" class="hover-link">Overview</a>
-                <a href="#" class="hover-link">Pricing</a>
-                <a href="#" class="hover-link">Usability Hub</a>
-                <a href="#" class="hover-link">Customers Page</a>
-                <a href="#" class="hover-link">Status Page</a>
-            </div>
-            <div class="link-column flex">
-                <h4>Methodology</h4>
-                <a href="#" class="hover-link">Overview</a>
-                <a href="#" class="hover-link">Pricing</a>
-                <a href="#" class="hover-link">Usability Hub</a>
-                <a href="#" class="hover-link">Customers Page</a>
-                <a href="#" class="hover-link">Status Page</a>
-            </div>
-            <div class="link-column flex">
-                <h4>Resources</h4>
-                <a href="#" class="hover-link">Overview</a>
-                <a href="#" class="hover-link">Pricing</a>
-                <a href="#" class="hover-link">Usability Hub</a>
-                <a href="#" class="hover-link">Customers Page</a>
-                <a href="#" class="hover-link">Status Page</a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- subfooter -->
-
-    <div class="subfooter">
-        <div class="container flex subfooter-container">
-            <a class="hover-link" href="#">Privacy policy</a>
-            <a class="hover-link" href="#">Terms & Condition</a>
-            <a class="hover-link" href="#">Security Information</a>
-            <a class="hover-link" href="#"><i class="fa-brands fa-facebook"></i></a>
-            <a class="hover-link" href="#"><i class="fa-brands fa-twitter"></i></a>
-        </div>
-    </div>
-
-    <script src="https://kit.fontawesome.com/c1fc3d2826.js" crossorigin="anonymous"></script>
-
-    <script>
-        const toggleButton = document.getElementById('nav-toggle');
-        const navLinks = document.getElementById('nav-links');
-
-        toggleButton.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        })
-
-    </script>
-
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Real people, everywhere</h2><p class="rise">You say who you need: new parents, nurses, people who hate apps. We find them in a few hours.</p><p class="rise">They get paid fairly. You get straight answers.</p></div>
+  <div class="pic2 rise"><img src="img/world.webp" alt="Four people on a globe" width="762" height="730" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/maps.webp" alt="Two people planning on a paper map" width="520" height="624" loading="lazy"></div>
+  <div><h2 class="rise">Start with one question</h2><p class="rise">Can they find the price? Do they know what you do? Pick one, and test only that.</p><p class="rise"><a class="btn" href="#menu">Choose a test</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(27vw,430px)"><span style="--i:0">R</span><span style="--i:1">e</span><span style="--i:2">m</span><span style="--i:3">o</span><span style="--i:4">t</span><span style="--i:5">e</span></p><div class="wrap foot"><p>Ask first, build second.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your plan</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Plan the tests</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
-
 </html>
